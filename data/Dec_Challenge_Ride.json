@@ -231,13 +231,13 @@
     "GO6856": {
       "display_name": "GO6856",
       "profile": "https://graph.facebook.com/1618376504/picture?height=256&width=256",
-      "monthly_distances": 22.41,
+      "monthly_distances": 60.77,
       "daily_distance_km": [
         0.0,
         0.0,
         22.41,
         0.0,
-        0.0,
+        38.36,
         0.0,
         0.0,
         0.0,
@@ -650,5 +650,5 @@
   "month_names": [
     "Dec 2026"
   ],
-  "last_synced": "05-12-2026 10:14"
+  "last_synced": "05-12-2026 19:05"
 }
