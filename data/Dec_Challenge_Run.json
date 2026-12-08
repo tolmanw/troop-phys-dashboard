@@ -193,7 +193,7 @@
     "JB4407": {
       "display_name": "JB4407",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/25293162/47205236/1/large.jpg",
-      "monthly_distances": 10.97,
+      "monthly_distances": 17.87,
       "daily_distance_km": [
         0.0,
         6.01,
@@ -201,7 +201,7 @@
         4.96,
         0.0,
         0.0,
-        0.0,
+        6.9,
         0.0,
         0.0,
         0.0,
@@ -650,5 +650,5 @@
   "month_names": [
     "Dec 2026"
   ],
-  "last_synced": "07-12-2026 23:36"
+  "last_synced": "08-12-2026 09:55"
 }
