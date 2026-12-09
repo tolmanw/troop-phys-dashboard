@@ -3,7 +3,7 @@
     "TO2388": {
       "display_name": "TO2388",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/15478346/24115300/2/large.jpg",
-      "monthly_time": 229,
+      "monthly_time": 278,
       "daily_time_min": [
         60,
         19,
@@ -13,7 +13,7 @@
         0,
         90,
         0,
-        0,
+        48,
         0,
         0,
         0,
@@ -193,7 +193,7 @@
     "JB4407": {
       "display_name": "JB4407",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/25293162/47205236/1/large.jpg",
-      "monthly_time": 100,
+      "monthly_time": 135,
       "daily_time_min": [
         0,
         0,
@@ -203,7 +203,7 @@
         57,
         0,
         0,
-        0,
+        35,
         0,
         0,
         0,
@@ -345,7 +345,7 @@
     "MI6344": {
       "display_name": "MI6344",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/101476051/30394628/2/large.jpg",
-      "monthly_time": 118,
+      "monthly_time": 178,
       "daily_time_min": [
         118,
         0,
@@ -353,7 +353,7 @@
         0,
         0,
         0,
-        0,
+        60,
         0,
         0,
         0,
@@ -497,7 +497,7 @@
     "TO2222": {
       "display_name": "TO2222",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/148744104/43796659/1/large.jpg",
-      "monthly_time": 124,
+      "monthly_time": 217,
       "daily_time_min": [
         0,
         0,
@@ -506,8 +506,8 @@
         0,
         45,
         0,
-        0,
-        0,
+        60,
+        33,
         0,
         0,
         0,
@@ -611,7 +611,7 @@
     "CA7540": {
       "display_name": "CA7540",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/41626900/17853855/1/large.jpg",
-      "monthly_time": 45,
+      "monthly_time": 75,
       "daily_time_min": [
         0,
         0,
@@ -621,7 +621,7 @@
         0,
         0,
         45,
-        0,
+        30,
         0,
         0,
         0,
@@ -650,5 +650,5 @@
   "month_names": [
     "Dec 2026"
   ],
-  "last_synced": "09-12-2026 06:27"
+  "last_synced": "09-12-2026 22:05"
 }
