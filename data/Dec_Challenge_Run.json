@@ -497,7 +497,7 @@
     "TO2222": {
       "display_name": "TO2222",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/148744104/43796659/1/large.jpg",
-      "monthly_distances": 23.06,
+      "monthly_distances": 28.99,
       "daily_distance_km": [
         0.0,
         4.43,
@@ -508,7 +508,7 @@
         8.67,
         0.0,
         0.0,
-        0.0,
+        5.92,
         0.0,
         0.0,
         0.0,
@@ -650,5 +650,5 @@
   "month_names": [
     "Dec 2026"
   ],
-  "last_synced": "10-12-2026 11:05"
+  "last_synced": "11-12-2026 05:20"
 }
