@@ -421,7 +421,7 @@
     "SH6615": {
       "display_name": "SH6615",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/134224107/42732138/1/large.jpg",
-      "monthly_time": 96,
+      "monthly_time": 173,
       "daily_time_min": [
         0,
         0,
@@ -433,7 +433,7 @@
         0,
         0,
         0,
-        0,
+        77,
         0,
         0,
         0,
@@ -650,5 +650,5 @@
   "month_names": [
     "Dec 2026"
   ],
-  "last_synced": "11-12-2026 05:20"
+  "last_synced": "11-12-2026 22:54"
 }
