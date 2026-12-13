@@ -193,7 +193,7 @@
     "JB4407": {
       "display_name": "JB4407",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/25293162/47205236/1/large.jpg",
-      "monthly_distances": 17.87,
+      "monthly_distances": 24.24,
       "daily_distance_km": [
         0.0,
         6.01,
@@ -206,7 +206,7 @@
         0.0,
         0.0,
         0.0,
-        0.0,
+        6.37,
         0.0,
         0.0,
         0.0,
@@ -307,7 +307,7 @@
     "SH5067": {
       "display_name": "SH5067",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/78169490/26581843/5/large.jpg",
-      "monthly_distances": 0.0,
+      "monthly_distances": 27.75,
       "daily_distance_km": [
         0.0,
         0.0,
@@ -320,7 +320,7 @@
         0.0,
         0.0,
         0.0,
-        0.0,
+        27.75,
         0.0,
         0.0,
         0.0,
@@ -421,7 +421,7 @@
     "SH6615": {
       "display_name": "SH6615",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/134224107/42732138/1/large.jpg",
-      "monthly_distances": 0.0,
+      "monthly_distances": 30.19,
       "daily_distance_km": [
         0.0,
         0.0,
@@ -434,7 +434,7 @@
         0.0,
         0.0,
         0.0,
-        0.0,
+        30.19,
         0.0,
         0.0,
         0.0,
@@ -497,7 +497,7 @@
     "TO2222": {
       "display_name": "TO2222",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/148744104/43796659/1/large.jpg",
-      "monthly_distances": 28.99,
+      "monthly_distances": 41.38,
       "daily_distance_km": [
         0.0,
         4.43,
@@ -510,7 +510,7 @@
         0.0,
         5.92,
         0.0,
-        0.0,
+        12.39,
         0.0,
         0.0,
         0.0,
@@ -535,7 +535,7 @@
     "BI0553": {
       "display_name": "BI0553",
       "profile": "https://lh3.googleusercontent.com/a/ACg8ocKrb94Y_UbwkNP9s75xPhz10wc_0YiAe3EvoTt65SiiUkpglA=s96-c",
-      "monthly_distances": 89.03,
+      "monthly_distances": 132.25,
       "daily_distance_km": [
         0.0,
         17.08,
@@ -548,7 +548,7 @@
         26.1,
         0.0,
         0.0,
-        0.0,
+        43.21,
         0.0,
         0.0,
         0.0,
@@ -650,5 +650,5 @@
   "month_names": [
     "Dec 2026"
   ],
-  "last_synced": "12-12-2026 12:10"
+  "last_synced": "13-12-2026 05:03"
 }
