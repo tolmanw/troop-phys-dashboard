@@ -345,7 +345,7 @@
     "MI6344": {
       "display_name": "MI6344",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/101476051/30394628/2/large.jpg",
-      "monthly_time": 178,
+      "monthly_time": 239,
       "daily_time_min": [
         118,
         0,
@@ -361,7 +361,7 @@
         0,
         0,
         0,
-        0,
+        61,
         0,
         0,
         0,
@@ -421,7 +421,7 @@
     "SH6615": {
       "display_name": "SH6615",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/134224107/42732138/1/large.jpg",
-      "monthly_time": 173,
+      "monthly_time": 347,
       "daily_time_min": [
         0,
         0,
@@ -437,7 +437,7 @@
         0,
         0,
         0,
-        0,
+        173,
         0,
         0,
         0,
@@ -650,5 +650,5 @@
   "month_names": [
     "Dec 2026"
   ],
-  "last_synced": "15-12-2026 07:21"
+  "last_synced": "16-12-2026 03:29"
 }
