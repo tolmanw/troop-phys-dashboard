@@ -1286,7 +1286,7 @@
     },
     "GO6856": {
       "display_name": "GO6856",
-      "profile": "https://graph.facebook.com/1618376504/picture?height=256&width=256",
+      "profile": "avatar/athlete/large.png",
       "monthly_distances": [
         29.49,
         125.78,
@@ -3644,5 +3644,5 @@
     "November 2026",
     "December 2026"
   ],
-  "last_synced": "16-12-2026 22:54"
+  "last_synced": "17-12-2026 03:01"
 }
