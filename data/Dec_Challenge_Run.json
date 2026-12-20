@@ -155,7 +155,7 @@
     "MA6404": {
       "display_name": "MA6404",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/6693142/2518556/2/large.jpg",
-      "monthly_distances": 7.59,
+      "monthly_distances": 19.13,
       "daily_distance_km": [
         0.0,
         0.0,
@@ -176,7 +176,7 @@
         0.0,
         0.0,
         0.0,
-        0.0,
+        11.53,
         0.0,
         0.0,
         0.0,
@@ -421,7 +421,7 @@
     "SH6615": {
       "display_name": "SH6615",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/134224107/42732138/1/large.jpg",
-      "monthly_distances": 30.19,
+      "monthly_distances": 35.5,
       "daily_distance_km": [
         0.0,
         0.0,
@@ -442,7 +442,7 @@
         0.0,
         0.0,
         0.0,
-        0.0,
+        5.31,
         0.0,
         0.0,
         0.0,
@@ -497,7 +497,7 @@
     "TO2222": {
       "display_name": "TO2222",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/148744104/43796659/1/large.jpg",
-      "monthly_distances": 47.17,
+      "monthly_distances": 52.07,
       "daily_distance_km": [
         0.0,
         4.43,
@@ -518,7 +518,7 @@
         0.0,
         0.0,
         0.0,
-        0.0,
+        4.9,
         0.0,
         0.0,
         0.0,
@@ -650,5 +650,5 @@
   "month_names": [
     "Dec 2026"
   ],
-  "last_synced": "20-12-2026 07:37"
+  "last_synced": "20-12-2026 14:05"
 }
