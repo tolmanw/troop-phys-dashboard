@@ -193,7 +193,7 @@
     "JB4407": {
       "display_name": "JB4407",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/25293162/47205236/1/large.jpg",
-      "monthly_time": 164,
+      "monthly_time": 192,
       "daily_time_min": [
         0,
         0,
@@ -213,7 +213,7 @@
         0,
         3,
         0,
-        0,
+        27,
         0,
         0,
         0,
@@ -650,5 +650,5 @@
   "month_names": [
     "Dec 2026"
   ],
-  "last_synced": "19-12-2026 22:47"
+  "last_synced": "20-12-2026 01:41"
 }
