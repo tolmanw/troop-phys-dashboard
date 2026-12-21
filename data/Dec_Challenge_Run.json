@@ -117,7 +117,7 @@
     "RE4713": {
       "display_name": "RE4713",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/57417660/17750610/3/large.jpg",
-      "monthly_distances": 26.94,
+      "monthly_distances": 33.96,
       "daily_distance_km": [
         0.0,
         0.0,
@@ -139,7 +139,7 @@
         0.0,
         0.0,
         0.0,
-        0.0,
+        7.02,
         0.0,
         0.0,
         0.0,
@@ -307,7 +307,7 @@
     "SH5067": {
       "display_name": "SH5067",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/78169490/26581843/5/large.jpg",
-      "monthly_distances": 27.75,
+      "monthly_distances": 0.0,
       "daily_distance_km": [
         0.0,
         0.0,
@@ -320,7 +320,7 @@
         0.0,
         0.0,
         0.0,
-        27.75,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -650,5 +650,5 @@
   "month_names": [
     "Dec 2026"
   ],
-  "last_synced": "21-12-2026 04:04"
+  "last_synced": "21-12-2026 12:36"
 }
