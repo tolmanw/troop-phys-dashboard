@@ -40,7 +40,7 @@
     },
     "WE2339": {
       "display_name": "WE2339",
-      "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/51494809/13782919/1/large.jpg",
+      "profile": "",
       "monthly_distances": 0.0,
       "daily_distance_km": [
         0.0,
@@ -421,7 +421,7 @@
     "SH6615": {
       "display_name": "SH6615",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/134224107/42732138/1/large.jpg",
-      "monthly_distances": 6.23,
+      "monthly_distances": 7.77,
       "daily_distance_km": [
         0.0,
         0.0,
@@ -443,7 +443,7 @@
         0.0,
         0.0,
         0.0,
-        0.0,
+        1.53,
         0.0,
         0.0,
         0.0,
@@ -650,5 +650,5 @@
   "month_names": [
     "Dec 2026"
   ],
-  "last_synced": "21-12-2026 21:27"
+  "last_synced": "22-12-2026 03:01"
 }
