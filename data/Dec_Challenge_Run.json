@@ -421,7 +421,7 @@
     "SH6615": {
       "display_name": "SH6615",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/134224107/42732138/1/large.jpg",
-      "monthly_distances": 47.08,
+      "monthly_distances": 51.53,
       "daily_distance_km": [
         0.0,
         0.0,
@@ -445,7 +445,7 @@
         5.31,
         6.24,
         5.33,
-        0.0,
+        4.45,
         0.0,
         0.0,
         0.0,
@@ -650,5 +650,5 @@
   "month_names": [
     "Dec 2026"
   ],
-  "last_synced": "23-12-2026 11:10"
+  "last_synced": "23-12-2026 18:41"
 }
