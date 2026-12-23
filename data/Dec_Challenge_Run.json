@@ -117,7 +117,7 @@
     "RE4713": {
       "display_name": "RE4713",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/57417660/17750610/3/large.jpg",
-      "monthly_distances": 41.81,
+      "monthly_distances": 48.5,
       "daily_distance_km": [
         0.0,
         0.0,
@@ -141,7 +141,7 @@
         0.0,
         7.02,
         7.85,
-        0.0,
+        6.69,
         0.0,
         0.0,
         0.0,
@@ -650,5 +650,5 @@
   "month_names": [
     "Dec 2026"
   ],
-  "last_synced": "23-12-2026 03:05"
+  "last_synced": "23-12-2026 11:10"
 }
