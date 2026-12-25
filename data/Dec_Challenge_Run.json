@@ -231,7 +231,7 @@
     "GO6856": {
       "display_name": "GO6856",
       "profile": "avatar/athlete/large.png",
-      "monthly_distances": 40.32,
+      "monthly_distances": 47.51,
       "daily_distance_km": [
         0.0,
         0.0,
@@ -257,7 +257,7 @@
         3.3,
         0.0,
         0.0,
-        0.0,
+        7.19,
         0.0,
         0.0,
         0.0,
@@ -650,5 +650,5 @@
   "month_names": [
     "Dec 2026"
   ],
-  "last_synced": "25-12-2026 18:27"
+  "last_synced": "25-12-2026 23:18"
 }
