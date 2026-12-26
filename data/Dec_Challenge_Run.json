@@ -611,7 +611,7 @@
     "CA7540": {
       "display_name": "CA7540",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/41626900/17853855/1/large.jpg",
-      "monthly_distances": 45.74,
+      "monthly_distances": 53.31,
       "daily_distance_km": [
         8.01,
         0.0,
@@ -638,7 +638,7 @@
         0.0,
         12.01,
         0.0,
-        0.0,
+        7.57,
         0.0,
         0.0,
         0.0,
@@ -650,5 +650,5 @@
   "month_names": [
     "Dec 2026"
   ],
-  "last_synced": "26-12-2026 11:27"
+  "last_synced": "26-12-2026 17:21"
 }
