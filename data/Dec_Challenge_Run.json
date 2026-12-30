@@ -535,7 +535,7 @@
     "BI0553": {
       "display_name": "BI0553",
       "profile": "https://lh3.googleusercontent.com/a/ACg8ocKrb94Y_UbwkNP9s75xPhz10wc_0YiAe3EvoTt65SiiUkpglA=s96-c",
-      "monthly_distances": 280.96,
+      "monthly_distances": 310.14,
       "daily_distance_km": [
         0.0,
         17.08,
@@ -566,7 +566,7 @@
         22.46,
         0.0,
         0.0,
-        0.0,
+        29.18,
         0.0
       ]
     },
@@ -650,5 +650,5 @@
   "month_names": [
     "Dec 2026"
   ],
-  "last_synced": "30-12-2026 15:51"
+  "last_synced": "30-12-2026 21:48"
 }

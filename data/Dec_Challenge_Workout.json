@@ -307,7 +307,7 @@
     "SH5067": {
       "display_name": "SH5067",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/78169490/26581843/5/large.jpg",
-      "monthly_time": 208,
+      "monthly_time": 266,
       "daily_time_min": [
         0,
         0,
@@ -338,7 +338,7 @@
         117,
         0,
         0,
-        0,
+        59,
         0
       ]
     },
@@ -650,5 +650,5 @@
   "month_names": [
     "Dec 2026"
   ],
-  "last_synced": "30-12-2026 15:51"
+  "last_synced": "30-12-2026 21:48"
 }
