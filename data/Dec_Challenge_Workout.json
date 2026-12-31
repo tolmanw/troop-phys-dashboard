@@ -535,10 +535,28 @@
     "BI0553": {
       "display_name": "BI0553",
       "profile": "https://lh3.googleusercontent.com/a/ACg8ocKrb94Y_UbwkNP9s75xPhz10wc_0YiAe3EvoTt65SiiUkpglA=s96-c",
-      "monthly_time": 0,
+      "monthly_time": 331,
       "daily_time_min": [
         0,
         0,
+        60,
+        0,
+        0,
+        28,
+        40,
+        0,
+        0,
+        0,
+        30,
+        0,
+        0,
+        0,
+        40,
+        0,
+        0,
+        0,
+        0,
+        50,
         0,
         0,
         0,
@@ -547,25 +565,7 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        83,
         0,
         0
       ]
@@ -650,5 +650,5 @@
   "month_names": [
     "Dec 2026"
   ],
-  "last_synced": "31-12-2026 02:09"
+  "last_synced": "31-12-2026 10:13"
 }
