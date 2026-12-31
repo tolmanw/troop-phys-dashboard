@@ -193,7 +193,7 @@
     "JB4407": {
       "display_name": "JB4407",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/25293162/47205236/1/large.jpg",
-      "monthly_time": 212,
+      "monthly_time": 218,
       "daily_time_min": [
         0,
         0,
@@ -225,7 +225,7 @@
         0,
         0,
         0,
-        0
+        6
       ]
     },
     "GO6856": {
@@ -421,7 +421,7 @@
     "SH6615": {
       "display_name": "SH6615",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/134224107/42732138/1/large.jpg",
-      "monthly_time": 1268,
+      "monthly_time": 1388,
       "daily_time_min": [
         0,
         0,
@@ -451,9 +451,9 @@
         20,
         120,
         180,
-        240,
+        300,
         110,
-        0
+        60
       ]
     },
     "SC1707": {
@@ -534,8 +534,8 @@
     },
     "BI0553": {
       "display_name": "BI0553",
-      "profile": "https://lh3.googleusercontent.com/a/ACg8ocKrb94Y_UbwkNP9s75xPhz10wc_0YiAe3EvoTt65SiiUkpglA=s96-c",
-      "monthly_time": 331,
+      "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/40500564/60610510/1/large.jpg",
+      "monthly_time": 376,
       "daily_time_min": [
         0,
         0,
@@ -567,7 +567,7 @@
         0,
         83,
         0,
-        0
+        45
       ]
     },
     "WH2319": {
@@ -650,5 +650,5 @@
   "month_names": [
     "Dec 2026"
   ],
-  "last_synced": "31-12-2026 10:13"
+  "last_synced": "31-12-2026 18:24"
 }

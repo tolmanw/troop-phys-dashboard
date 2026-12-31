@@ -1076,12 +1076,12 @@
       "monthly_distances": [
         52.35,
         82.5,
-        109.03
+        116.54
       ],
       "monthly_time": [
         526,
         798,
-        1176
+        1234
       ],
       "daily_distance_km": [
         [
@@ -1180,7 +1180,7 @@
           0.0,
           2.17,
           5.08,
-          0.0
+          7.52
         ]
       ],
       "daily_time_min": [
@@ -1280,7 +1280,7 @@
           0.0,
           35.77,
           74.78,
-          0.0
+          57.73
         ]
       ]
     },
@@ -2360,12 +2360,12 @@
       "monthly_distances": [
         108.08,
         129.22,
-        228.13
+        242.02
       ],
       "monthly_time": [
         1726,
         1706,
-        2075
+        2254
       ],
       "daily_distance_km": [
         [
@@ -2462,9 +2462,9 @@
           21.96,
           5.0,
           30.0,
-          5.0,
+          5.5,
           17.53,
-          0.0
+          13.4
         ]
       ],
       "daily_time_min": [
@@ -2562,9 +2562,9 @@
           102.3,
           120.0,
           180.0,
-          240.0,
+          300.0,
           142.58,
-          0.0
+          119.3
         ]
       ]
     },
@@ -2998,7 +2998,7 @@
     },
     "BI0553": {
       "display_name": "BI0553",
-      "profile": "https://lh3.googleusercontent.com/a/ACg8ocKrb94Y_UbwkNP9s75xPhz10wc_0YiAe3EvoTt65SiiUkpglA=s96-c",
+      "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/40500564/60610510/1/large.jpg",
       "monthly_distances": [
         175.56,
         364.3,
@@ -3007,7 +3007,7 @@
       "monthly_time": [
         1088,
         2140,
-        2454
+        2499
       ],
       "daily_distance_km": [
         [
@@ -3206,7 +3206,7 @@
           0.0,
           82.97,
           193.58,
-          0.0
+          45.0
         ]
       ]
     },
@@ -3430,12 +3430,12 @@
       "monthly_distances": [
         101.63,
         69.24,
-        93.52
+        100.07
       ],
       "monthly_time": [
         1104,
         795,
-        524
+        557
       ],
       "daily_distance_km": [
         [
@@ -3534,7 +3534,7 @@
           6.01,
           0.0,
           0.0,
-          0.0
+          6.55
         ]
       ],
       "daily_time_min": [
@@ -3634,7 +3634,7 @@
           33.13,
           0.0,
           0.0,
-          0.0
+          32.95
         ]
       ]
     }
@@ -3644,5 +3644,5 @@
     "November 2026",
     "December 2026"
   ],
-  "last_synced": "31-12-2026 10:13"
+  "last_synced": "31-12-2026 18:24"
 }
