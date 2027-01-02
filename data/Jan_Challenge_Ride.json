@@ -3,10 +3,10 @@
     "TO2388": {
       "display_name": "TO2388",
       "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/15478346/24115300/2/large.jpg",
-      "monthly_distances": 0.0,
+      "monthly_distances": 6.72,
       "daily_distance_km": [
         0.0,
-        0.0,
+        6.72,
         0.0,
         0.0,
         0.0,
@@ -650,5 +650,5 @@
   "month_names": [
     "Jan 2027"
   ],
-  "last_synced": "02-01-2027 09:55"
+  "last_synced": "02-01-2027 16:46"
 }
